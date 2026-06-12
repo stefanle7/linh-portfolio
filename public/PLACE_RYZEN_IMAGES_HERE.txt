@@ -1,0 +1,10 @@
+Drop your two Ryzen screenshots into THIS folder, named exactly:
+
+  ryzen-linkedin.png    -> the Ryzen Solutions LinkedIn posts screenshot
+  ryzen-instagram.png   -> the Ryzen Solutions Instagram grid screenshot
+
+Once they're here, they'll automatically appear in the
+"Corporate Communications & Social Media" section.
+Until then, the section falls back to the existing Wix images.
+
+(You can delete this note file afterward.)
